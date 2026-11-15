@@ -7,3 +7,8 @@ Personal academic site of Karan Vasudev Katariya.
 - `assets/`: styles and script
 
 Hosted with GitHub Pages (Settings > Pages > deploy from `main` branch, root).
+
+
+## Pages
+
+index.html (about + news), publications.html, research.html, cv.html, outreach.html. Shared styling in assets/style.css. To show a portrait on the About page, add a file named assets/photo.jpg.

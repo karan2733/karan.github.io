@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research | Karan Vasudev Katariya</title>
+  <meta name="description" content="PMRF Ph.D. candidate at IIT Kharagpur working on oscillations, protection and EMT modelling of power grids with high penetration of converter-interfaced resources.">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="bar">
+    <div class="icons">
+      <a href="mailto:katariyakaranvasudev@kgpian.iitkgp.ac.in" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" width="26" height="26"><path fill="currentColor" d="M2 4h20v16H2z" opacity="0"/><path fill="currentColor" d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4.2-8 5-8-5V6l8 5 8-5z"/></svg></a>
+      <a href="https://scholar.google.com/citations?user=JeS9tnwAAAAJ&hl=en" aria-label="Google Scholar" title="Google Scholar"><svg viewBox="0 0 24 24" width="26" height="26"><path fill="currentColor" d="M12 2 1 9l4 2.6V16h2v-3.1l5 3.3 7-4.6V16h2V9L12 2zM5.8 14.2v2.6C5.8 19 8.6 21 12 21s6.2-2 6.2-4.2v-2.6L12 18.3l-6.2-4.1z"/></svg></a>
+    </div>
+    <nav><a href="index.html">about</a><a href="publications.html">Publications</a><a href="research.html" class="active">Research</a><a href="cv.html">CV</a><a href="outreach.html">Outreach</a></nav>
+  </div>
+</header>
+<main>
+<div class="page">
+<h1 class="pt">Research</h1>
+    <div class="grid">
+      <div class="card">
+        <h3>Oscillation source identification</h3>
+        <p>Matrix Pencil based frequency estimation and spatiotemporal mode-component ratios to localize forced oscillations from governors, exciters, cyclic loads and HVDC.</p>
+      </div>
+      <div class="card">
+        <h3>System integrity protection</h3>
+        <p>A PMU data-driven, three-stage scheme for controller-level isolation of sustained oscillations, validated on WECC test systems and Indian grid data.</p>
+      </div>
+      <div class="card">
+        <h3>Protection with IBRs</h3>
+        <p>How converter controls cause false distance-relay operation, and a scheme that tells power swings from faults on lines connecting inverter-based resources.</p>
+      </div>
+      <div class="card">
+        <h3>Grid-forming wind control</h3>
+        <p>Adaptive-droop and virtual-inertia control of PMSG wind turbines for frequency support and better damping, validated in real time on Speedgoat.</p>
+      </div>
+      <div class="card">
+        <h3>Data-center load oscillations</h3>
+        <p>ConceFT-based estimation of time-varying forced oscillation frequency injected by AI training loads, tested down to &minus;7 dB noise.</p>
+      </div>
+      <div class="card">
+        <h3>Inertia and weak grids</h3>
+        <p>Online inertia estimation from PMU data, and STATCOM and PLL behaviour at weak-grid solar plants.</p>
+      </div>
+    </div>
+<h2 class="sect">Research in operation</h2>
+    <p>The Oscillation Source Identification (OSI) tool reads PMU data from the wide-area measurement system, detects sustained oscillations, estimates their modes and points operators to the source location.</p>
+    <div class="stats">
+      <div class="stat"><b>Dec 2022</b><span>live at NERLDC (81 PMUs)</span></div>
+      <div class="stat"><b>3500+</b><span>PMUs at NLDC since Oct 2026</span></div>
+      <div class="stat"><b>20+</b><span>events located in real time</span></div>
+    </div>
+    <p class="muted" style="margin-top:14px">Recognized with an achievement certificate from NLDC and NERLDC, Grid India. I also develop OSIPy, an open-source Python tool for oscillation analysis.</p>
+</div>
+</main>
+<footer class="foot">&copy; <span id="yr">2026</span> Karan Vasudev Katariya. Department of Electrical Engineering, IIT Kharagpur.</footer>
+<script>document.getElementById("yr").textContent = new Date().getFullYear();</script>
+</body>
+</html>
