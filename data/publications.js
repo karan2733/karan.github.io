@@ -63,7 +63,7 @@ window.PUBLICATIONS = [
     doi: "10.1109/MPE.2024.3446737" },
 
   // ---------------- Book chapter ----------------
-  { type: "chapter", year: 2022,
+  { type: "chapter", year: 2022, award: "Best Paper Award, 2nd Electric Power and Renewable Energy Conference, NIT Jamshedpur (2021)",
     authors: "K. Katariya, S. Kumar, N. Roy, S. C. De, A. K. Pradhan, P. Bajpai",
     title: "Interpreting Synchronized Substation Voltage Data",
     venue: "Recent Advances in Power Systems, Lecture Notes in Electrical Engineering, vol. 812, Springer, Singapore",
